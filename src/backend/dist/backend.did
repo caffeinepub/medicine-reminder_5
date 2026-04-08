@@ -1,0 +1,19 @@
+type Medicine = 
+ variant {
+   aspirin;
+   metosartan;
+   statin;
+ };
+type DateKey = text;
+type DailyRecord = 
+ record {
+   aspirin: bool;
+   date: DateKey;
+   metosartan: bool;
+   statin: bool;
+ };
+service : {
+  getHistory: () -> (vec DailyRecord) query;
+  getToday: () -> (DailyRecord) query;
+  toggleMedicine: (medicine: Medicine) -> (DailyRecord);
+}

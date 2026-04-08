@@ -1,0 +1,26 @@
+// Version: 1.0.0
+type DailyRecord__242640051 =
+  {
+    aspirin : Bool;
+    date : DateKey__182145778;
+    metosartan : Bool;
+    statin : Bool
+  };
+type Data__791452850<K, V> =
+  {var count : Nat__490723111; kvs : [var ?(K, V)]};
+type DateKey__182145778 = DateKey__856556366;
+type DateKey__856556366 = Text;
+type Internal__8484328<K, V> =
+  {children : [var ?Node__46230540<K, V>]; data : Data__791452850<K, V>};
+type Leaf__809889148<K, V> = {data : Data__791452850<K, V>};
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type Node__46230540<K, V> =
+  {#internal : Internal__8484328<K, V>; #leaf : Leaf__809889148<K, V>};
+actor {
+  stable records :
+    {
+      var root : Node__46230540<DateKey__182145778, DailyRecord__242640051>;
+      var size : Nat__490723111
+    }
+};

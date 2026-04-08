@@ -1,0 +1,20 @@
+{
+  "overview": "A daily medicine tracking app that helps you remember which medicines you've taken. Check off Metosartan, Aspirin, and Statin each day and view your 30-day history.",
+  "features": [
+    "Daily medicine checklist with checkboxes",
+    "Mark each medicine as taken with a single tap",
+    "Visual feedback when medicines are checked off",
+    "30-day history view to review past intake",
+    "Persistent data — survives page reloads"
+  ],
+  "category": "productivity",
+  "tags": [
+    "medicine",
+    "health",
+    "reminder",
+    "tracker",
+    "daily",
+    "checklist"
+  ],
+  "last_updated": "2026-04-08T11:40:36.046Z"
+}
